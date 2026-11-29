@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-pWQv6SbDqFJnnhvWKwEJZqsAnu7kKUU8lQN3UpFWu7w='; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Ctrl settings</title>
+<link rel="icon" href="../assets/favicon.svg?v=chameleon-2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=chameleon-2">
+<link rel="preload" href="../assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css?v=20261111.chameleon2">
+<style>
+main { min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 48px var(--gutter); text-align: center; }
+main h1 { font-size: 32px; line-height: 40px; max-width: 14em; }
+main p { max-width: 24em; color: var(--muted); }
+main .mark { width: 56px; height: 56px; }
+main .button { margin-top: 16px; }
+main .button[hidden], main p[hidden] { display: none; }
+main .small { font-size: 14px; line-height: 20px; color: var(--dim); }
+</style>
+</head>
+<body>
+<main id="main">
+  <svg class="mark" aria-hidden="true" width="56" height="56" viewBox="0 0 64 64"><use href="../assets/ctrl-mark.svg?v=chameleon-2#chameleon"/></svg>
+  <h1>Someone shared their Ctrl settings with you.</h1>
+  <p>Opening replaces your controls and look and adds their saved remotes. Your devices stay as they are.</p>
+  <a class="button" id="open" href="#" hidden>Open in Ctrl</a>
+  <p id="none" hidden>This link has no settings in it.</p>
+  <p class="small">Don't have Ctrl yet? Coming to the App Store.</p>
+  <p class="small">Nothing happens? Open this page in Safari.</p>
+</main>
+<script>var a=document.getElementById('open'),h=location.hash;
+if(h.length>1){a.href='ctrl://s'+h;a.hidden=false}else{document.getElementById('none').hidden=false}</script>
+</body>
+</html>
